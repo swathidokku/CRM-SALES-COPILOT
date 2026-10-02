@@ -48,7 +48,7 @@ Output format:
         content: prompt
       }
     ],
-    model: "llama-3.3-70b-versatile"
+    model: "openai/gpt-oss-120b"
   });
 
  const response =
@@ -83,7 +83,7 @@ Email Body:
           content: prompt
         }
       ],
-      model: "llama-3.3-70b-versatile"
+      model: "openai/gpt-oss-120b"
     });
 
   return completion.choices[0].message.content;
@@ -152,7 +152,7 @@ Notes: ${leadData.notes}
         content: prompt
       }
     ],
-    model: "llama-3.3-70b-versatile"
+    model: "openai/gpt-oss-120b"
   });
 const response =
   completion.choices[0].message.content;
@@ -203,7 +203,7 @@ Rules:
         content: prompt
       }
     ],
-    model: "llama-3.3-70b-versatile"
+    model: "openai/gpt-oss-120b"
   });
 
   const response =
@@ -238,7 +238,7 @@ ${notes}
           content: prompt
         }
       ],
-      model: "llama-3.3-70b-versatile"
+      model: "openai/gpt-oss-120b"
     });
 
   return completion.choices[0].message.content;
@@ -268,7 +268,7 @@ Give a practical sales-focused answer.
           content: prompt
         }
       ],
-      model: "llama-3.3-70b-versatile"
+      model: "openai/gpt-oss-120b"
     });
 
   return completion
